@@ -1,0 +1,137 @@
+body {
+    font-family: Arial, sans-serif;
+    background: url("bg2.avif") no-repeat center center fixed;
+    background-size: cover;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    color: #000000;
+  }
+  
+  
+  h1 {
+    margin-bottom: 20px;
+  }
+  
+  .board {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+  }
+  
+  .column {
+    background: #000000;
+    border-radius: 8px;
+    padding: 20px;
+    width: 30%;
+    color: white;
+  }
+  
+  .column h2 {
+    margin-top: 0;
+  }
+  
+  .column hr {
+    margin: 10px 0;
+    border: none;
+    border-top: 2px solid currentColor;
+  }
+  
+  .task-list {
+    min-height: 100px;
+  }
+  
+  .task {
+    background: white;
+    color: black;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    text-align: left;
+    cursor: move;
+    position: relative;
+  }
+  
+  .task h4 {
+    margin: 0;
+    font-weight: bold;
+  }
+  
+  .task p {
+    margin: 5px 0 0;
+  }
+  
+  .task .close {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    cursor: pointer;
+    font-size: 18px;
+  }
+  
+  .add-btn {
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+  }
+  
+  .add-btn.todo {
+    background: #f45c5c;
+  }
+  
+  .add-btn.in-progress {
+    background: #f4c542;
+    color: black;
+  }
+  
+  .add-btn.done {
+    background: #4caf50;
+  }
+  
+  .modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .modal.hidden {
+    display: none;
+  }
+  
+  .modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 300px;
+    text-align: left;
+  }
+  
+  .modal-content h3 {
+    margin-top: 0;
+    text-align: center;
+  }
+  
+  .modal-content input,
+  .modal-content textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .modal-actions {
+    display: flex;
+    justify-content: space-between;
+  }
